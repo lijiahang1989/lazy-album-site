@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lazy Album</title>
+  <style>
+    :root {
+      --bg: #fafaf8;
+      --surface: #ffffff;
+      --ink: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --link: #18181b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      padding: 56px 20px 88px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+
+    main {
+      max-width: 660px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 48px 44px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+      font-weight: 650;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+
+    .lead {
+      margin: 0 0 28px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    h2 {
+      margin: 32px 0 10px;
+      font-size: 1.125rem;
+      font-weight: 620;
+      letter-spacing: -0.01em;
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0 0 16px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .footer-link {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: #a1a1aa;
+    }
+
+    a:hover {
+      text-decoration-color: var(--ink);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 24px 14px 56px;
+      }
+
+      main {
+        padding: 32px 22px;
+        border-radius: 8px;
+      }
+
+      h1 {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Lazy Album</h1>
+    <p class="lead">A family photo product in active testing — not a launch page.</p>
+
+    <p>I'm Jiahang Li, a dad in China and a solo founder. I'm building Lazy Album because our family has 90,000+ photos and videos that are hard to find, and even harder to turn into something we'd actually sit down and watch.</p>
+
+    <p>The product is one system with two layers. An image system imports from phones, cameras, and drives, organizes the library, and helps pick highlights. An album layer turns those highlights into stories and short films — stylized stills and short clips.</p>
+
+    <h2>What's working today</h2>
+    <p>I run a local build on my Mac: I can browse the library and timeline, open a photo's output view, generate stylized stills (including comic-card and film looks), and play short clips made from real family photos. A developer build of the iPhone app is installed on my own phone and is in device testing. All of this is being tested on our own archive, not with public users.</p>
+
+    <h2>What isn't done</h2>
+    <p>This is not a public product, and it is not on the App Store. Automatic highlight selection and “what this memory means” still need a person in the loop. I will not pretend it has launched.</p>
+
+    <h2>How I build with Grok</h2>
+    <p>I already use Grok and Grok Bot every day to design, code, and iterate on this product. Generation inside the product currently uses a third-party image and video model; Grok is the stack I build with. I'm applying because I can give concrete feedback from that daily work: long-running agents, computer-use workflows, and reviewing photo and video output.</p>
+
+    <p class="footer-link">Public writing: <a href="https://x.com/jiahangai" rel="noopener noreferrer">https://x.com/jiahangai</a></p>
+  </main>
+</body>
+</html>
