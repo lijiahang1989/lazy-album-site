@@ -122,10 +122,13 @@
     <p>I run a local build on my Mac: I can browse the library and timeline, open a photo's output view, generate stylized stills (including comic-card and film looks), and play short clips made from real family photos. A developer build of the iPhone app is installed on my own phone and is in device testing. All of this is being tested on our own archive, not with public users.</p>
 
     <h2>What isn't done</h2>
-    <p>This is not a public product, and it is not on the App Store. Automatic highlight selection and “what this memory means” still need a person in the loop. I will not pretend it has launched.</p>
+    <p>This is not a public product yet, and it is not on the App Store. Automatic highlight selection and “what this memory means” still need a person in the loop. The next milestone is a small private TestFlight beta with 10–20 parent testers to validate the workflow on other families' archives before any public launch. I will not pretend it has launched.</p>
 
     <h2>How I build with Grok</h2>
-    <p>I already use Grok and Grok Bot every day to design, code, and iterate on this product. Generation inside the product currently uses a third-party image and video model; Grok is the stack I build with. I'm applying because I can give concrete feedback from that daily work: long-running agents, computer-use workflows, and reviewing photo and video output.</p>
+    <p>I already use Grok and Grok Bot every day to design, code, and iterate on this product. Because the initial prototype targeted mainland China, generation inside the product currently uses a third-party image and video model for local network reliability, while Grok is the stack I build with. With xAI's builder support, I plan to benchmark and integrate Grok's native image/video and API stack so I can expand Lazy Album to overseas families as well.</p>
+
+    <p>Concrete feedback from my daily workflow:</p>
+    <p>In a single long-running task, reasoning depth and output quality often drop mid-run: early steps feel thorough, later wrap-up or implementation looks like a quieter, lower-capability pass, as if silent model routing or a mid-session fallback occurred with no signal. Computer-use is also brittle on auth: QR or phone-scan logins often fail to bind the signed-in session to the agent browser, so after a handoff the page is still logged out and the run cannot be reliably resumed.</p>
 
     <p class="footer-link">Public writing: <a href="https://x.com/jiahangai" rel="noopener noreferrer">https://x.com/jiahangai</a></p>
   </main>
